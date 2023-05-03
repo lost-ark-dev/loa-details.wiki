@@ -12,7 +12,7 @@ See [README#Requirements](https://github.com/lost-ark-dev/loa-details#requiremen
 ## Usage instruction & tips
 
 -   To have proper data, you should always start your meter (at least) before entering a raid (before the loading start). It is fine as long as you can see the name of every player (including you)
--   It is NOT required to run in a VM or 2PC. It may be safer ? or maybe not ?
+-   It is NOT required to run in a VM or 2PC. It may be safer? or maybe not?
 -   If you are using a VM, pls be sure you have followed each step of the [VM community guide](https://docs.google.com/document/d/1HTXsGOHWmSRR4JF1WYoYnTh18qGr8xSLaocCU8LtRSg/edit#heading=h.kwuvzrym98x7)
 -   If you are using a VPN, you often will need to turn on "Raw socket" in the options. Some vpns may not work, pls refer to our support forum on [discord](https://discord.gg/C3fr3EBXbS)
 
@@ -115,7 +115,7 @@ Buffs tabs are split into 3, that provide the same metric, but split buffs by so
 
 ---
 
-## **Data Graphs (soon ?)**
+## **Data Graphs (soon?)**
 
 ...
 
