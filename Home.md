@@ -160,8 +160,10 @@ It is currently sharing the same features as live view, but it is planned to hav
 
 The parse view allows you to nagivate your logging sessions, pick the one you want and will display a list of all encounters you did during that session.
 
-![parse session list](assets/parse_session_list.png)
-![parse encounter list](assets/parse_encounter_list.png)
+![parse_session_list](https://user-images.githubusercontent.com/19239973/236073085-efc9750a-cb4c-41a9-9fba-87d53284f03d.png)
+
+![parse_encounter_list](https://user-images.githubusercontent.com/19239973/236073200-80f6a699-128c-4bf8-9412-82acba874e5d.png)
+
 
 # **UI Features**
 
