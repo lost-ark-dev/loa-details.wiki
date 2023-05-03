@@ -38,7 +38,7 @@ Damage tab has many different metrics that you can chose to display or not in th
 -   DDebuf%: Damage debuffed percent (percent of damage done while the player was debuffed by a support-> brand)
 -   CNTR: Counter (number of counters done by the player)
 
-![data table damage](assets/data_table_damage.png)
+![data_table_damage](https://user-images.githubusercontent.com/19239973/236068095-c91cf039-3aef-41d4-a89f-0db41cf24238.png)
 
 ### <ins>**Tanked (TANK)**</ins>
 
@@ -48,7 +48,7 @@ Tank tabs shows the amount of damage received (health lost) with 3 metrics:
 -   T%: Tanked percent (Percent of damaged tanked across all players)
 -   TPS: Tanked per second
 
-![data table tank](assets/data_table_tank.png)
+![data_table_tank](https://user-images.githubusercontent.com/19239973/236068127-0af2b553-8eef-4118-9a9a-a857f7c05b65.png)
 
 ### <ins>**Shields**</ins>
 
@@ -66,7 +66,8 @@ For each of those tabs, you will be able to see 3 constant metrics:
 -   SPS: Shield per second (1st metric per second)
 
 As well as detailed columns for each shield source
-![data table shield](assets/data_table_shield.png)
+![data_table_shield](https://user-images.githubusercontent.com/19239973/236067973-7a45ac7c-27ca-41af-9aaf-bc0fe2483c39.png)
+
 For each column, you can see details about the source by hovering the icon with your mouse. In general:
 
 -   For class skills you'll see Class, buff name as well as source skill (Note: source skill may be wrong if 2 skills share the exact same buff internally)
@@ -103,14 +104,17 @@ Buffs tabs are split into 3, that provide the same metric, but split buffs by so
 <ins>Settings</ins>
 
 -   Those 3 last parts come with individual settings for buff type filtering among:
+
     ![image](https://user-images.githubusercontent.com/19239973/224739217-56c6843c-1451-4058-8004-df288375fa50.png)
     Setting Show Any will ignore all the buff types & display everything.
     Settings other will show the buff if at least one of the selected types matches the one or more effects of the buff.
 
 -   Checkboxes to toggle pages (for dmg & hit individually):
+
     ![image](https://user-images.githubusercontent.com/19239973/224739709-26267a60-6cd9-4e7e-99a3-9ede972aa2d5.png)
 
 -   Checkboxes to toggle support buff overview:
+
     ![image](https://user-images.githubusercontent.com/19239973/224740140-eed36d76-e25e-426c-91df-5dbac747aecd.png)
 
 ---
@@ -128,7 +132,7 @@ Data can be seen in 2 different places: Live view and Parsed logs.
 Live view allow you to see your encounter performance in real time, with the encounter starting from the 1st entity getting hit, and stopping on boss death or resets.
 You can also manually reset live view or pause the timer as you like, but this will have no effect on the parse view.
 
-![live view](assets/live_view.png)
+![live_view](https://user-images.githubusercontent.com/19239973/236068172-725d54cc-c2f3-4d98-9966-8f82d0197c58.png)
 
 The parse view will reprocess your encounter from the log file, and provide the same output for everyone, it allows you to come back to your previous encounters for a more in-depth analysis.
 Parse view can't be manually resetted or time manipulated, so the output will be the same for everyone parsing it.
@@ -144,7 +148,8 @@ The parse view allows you to nagivate your logging sessions, pick the one you wa
 
 ## **Live view**
 
-![live view ui features](assets/live_view_ui_features.png)
+![live_view_ui_features](https://user-images.githubusercontent.com/19239973/236068233-547f3623-c110-44c2-ba78-62b0c345c30e.png)
+
 
 1. Current time of the encounter
 2. Version of the app, to be sure your bring the latest features & last game version support
@@ -172,12 +177,15 @@ The main page allows you to have a quick overview of LOA Details' info, includin
 
 ## **Tray icon & menu**
 
-When LOA Details is running, you'll see a mokoko icon (![favicon](assets/favicon-16x16.png)) in windows' system tray.
+
+When LOA Details is running, you'll see a mokoko icon (![favicon-16x16](https://user-images.githubusercontent.com/19239973/236068266-d6e8536a-3052-4e03-a66c-8b86b384d9c4.png)) in windows' system tray.
 
 -   Double clicking (left) this icon will bring up [Main window](#main-window).
 -   Right clicking will open the system tray menu.
-    ![tray menu](assets/tray_menu.png)
-    It will allow you to
+
+    ![tray_menu](https://user-images.githubusercontent.com/19239973/236068308-f5943329-3310-4785-8edc-60a11f404414.png)
+
+    It will allow you to:
     -   Show LOA Details' main window
     -   Reset any window positions (usefull if you don't see the windows, after for example changing monitor resolution)
     -   Close LOA Details
