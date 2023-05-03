@@ -20,6 +20,9 @@ See [README#Requirements](https://github.com/lost-ark-dev/loa-details#requiremen
 
 ## **Data Tables**
 
+Data tables will display data for all players in the current encounter. You will by default see the overview, with a summury for each player. And you can open skill breakdown by left clicking on a player.
+You can go back to the breakdown by right-clicking on a skill
+
 ### <ins>**Damage (DMG)**</ins>
 
 This tab will display damage of all players, as well as siderals (if enabled)
@@ -39,6 +42,18 @@ Damage tab has many different metrics that you can chose to display or not in th
 -   CNTR: Counter (number of counters done by the player)
 
 ![data_table_damage](https://user-images.githubusercontent.com/19239973/236068095-c91cf039-3aef-41d4-a89f-0db41cf24238.png)
+
+When opening skill breakdown, you can see extra columns:
+
+-   MaxDmg: Maximum damage done in a single hit of the skill
+-   AvgDmg: Average damage done per hit
+-   AvgCast: Average damage done per cast (`total damage/number of cast`)
+-   TotalHits: Number of hits
+-   TotalCasts: Number of casts (including canceled casts, by user or by abnormal move)
+-   Hits/s: Hits per second
+-   Casts/s: Casts per second
+
+For some skills, you may see 2 entries with the same skill name, it is because that skill has multiple casts with different SkillId, or not SkillId but different SkillEffectId (for example for damage coming from dots on tripods). You can see the SkillId or SkillEffectId by hovering the skill icon:
 
 ### <ins>**Tanked (TANK)**</ins>
 
@@ -150,7 +165,6 @@ The parse view allows you to nagivate your logging sessions, pick the one you wa
 
 ![live_view_ui_features](https://user-images.githubusercontent.com/19239973/236068233-547f3623-c110-44c2-ba78-62b0c345c30e.png)
 
-
 1. Current time of the encounter
 2. Version of the app, to be sure your bring the latest features & last game version support
 3. Encounter header: May include encounter wide stats (customizable in the settings), like:
@@ -177,7 +191,6 @@ The main page allows you to have a quick overview of LOA Details' info, includin
 
 ## **Tray icon & menu**
 
-
 When LOA Details is running, you'll see a mokoko icon (![favicon-16x16](https://user-images.githubusercontent.com/19239973/236068266-d6e8536a-3052-4e03-a66c-8b86b384d9c4.png)) in windows' system tray.
 
 -   Double clicking (left) this icon will bring up [Main window](#main-window).
@@ -186,6 +199,7 @@ When LOA Details is running, you'll see a mokoko icon (![favicon-16x16](https://
     ![tray_menu](https://user-images.githubusercontent.com/19239973/236068308-f5943329-3310-4785-8edc-60a11f404414.png)
 
     It will allow you to:
+
     -   Show LOA Details' main window
     -   Reset any window positions (usefull if you don't see the windows, after for example changing monitor resolution)
     -   Close LOA Details
