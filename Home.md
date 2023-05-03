@@ -53,7 +53,11 @@ When opening skill breakdown, you can see extra columns:
 -   Hits/s: Hits per second
 -   Casts/s: Casts per second
 
+![data_table_damage_breakdown](https://user-images.githubusercontent.com/19239973/236071006-0cfa0e4a-5234-4b84-bb45-d67a118faa87.png)
+
 For some skills, you may see 2 entries with the same skill name, it is because that skill has multiple casts with different SkillId, or not SkillId but different SkillEffectId (for example for damage coming from dots on tripods). You can see the SkillId or SkillEffectId by hovering the skill icon:
+
+![image](https://user-images.githubusercontent.com/19239973/236071077-a2596b58-9ca8-4adc-949c-62bc64cc57a5.png)
 
 ### <ins>**Tanked (TANK)**</ins>
 
